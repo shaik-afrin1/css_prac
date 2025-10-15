@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Animations</title>
+<style>
+@keyframes move {
+  0% { transform: translateX(0); }
+  50% { transform: translateX(150px); }
+  100% { transform: translateX(0); }
+}
+.box {
+  width: 100px;
+  height: 100px;
+  background: purple;
+  animation: move 2s infinite;
+}
+</style>
+</head>
+<body>
+<h1>Animations</h1>
+<div class="box"></div>
+</body>
+</html>
